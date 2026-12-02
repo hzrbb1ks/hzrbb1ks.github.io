@@ -1,0 +1,1253 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>农村一丝不拉演唱会_乡村舞台现场_草根歌手视频</title>
+<meta name="description" content="农村一丝不拉演唱会官方网站，专注乡村舞台现场与草根歌手原创内容，为企业、创作者与观众搭建高品质视频内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23fde68a' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23fde68a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --amber:#c2410c;
+  --amber-deep:#9a3412;
+  --amber-soft:#fb923c;
+  --honey:#fbbf24;
+  --cream:#fdf6ec;
+  --paper:#fffaf3;
+  --ink:#2a1c12;
+  --ink-soft:#6b5544;
+  --line:#ecd9c2;
+  --shadow:0 10px 30px rgba(122,65,20,.10);
+  --radius:18px;
+  --header-h:118px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+section{scroll-margin-top:calc(var(--header-h) + 12px)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ============ 吸顶区 ============ */
+.sticky-zone{position:sticky;top:0;z-index:80;box-shadow:0 4px 18px rgba(122,65,20,.08)}
+.notice-bar{
+  background:linear-gradient(90deg,var(--amber-deep),var(--amber) 45%,#d97706);
+  color:#fff7ec;font-size:13.5px;letter-spacing:.2px;
+  display:flex;align-items:center;gap:12px;
+  padding:8px 0;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:12px;overflow:hidden}
+.notice-tag{
+  flex:0 0 auto;background:#fff2d8;color:var(--amber-deep);
+  font-weight:700;border-radius:999px;padding:2px 10px;font-size:12px;
+}
+.notice-track{display:flex;gap:34px;white-space:nowrap;animation:slideNotice 26s linear infinite}
+.notice-track span{opacity:.95}
+.notice-track b{color:#ffe9b8;font-weight:600}
+@keyframes slideNotice{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.notice-close{flex:0 0 auto;color:#ffe9c8;font-size:16px;padding:0 4px;line-height:1}
+.notice-bar.collapsed{display:none}
+
+.site-header{background:rgba(255,250,243,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:22px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.brand-mark{
+  width:46px;height:46px;border-radius:14px;flex:0 0 auto;
+  background:radial-gradient(circle at 32% 28%,#fb923c,#c2410c 70%);
+  display:grid;place-items:center;color:#fde68a;font-weight:800;font-size:20px;
+  box-shadow:0 6px 14px rgba(194,65,12,.28);
+}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.5px;line-height:1.2}
+.brand-sub{font-size:11.5px;color:var(--ink-soft);letter-spacing:2px}
+
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;flex:1 1 auto}
+.main-nav a{padding:7px 12px;border-radius:999px;font-size:14.5px;color:var(--ink-soft);transition:.2s}
+.main-nav a:hover{background:#fbe7cf;color:var(--amber-deep)}
+
+.header-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;gap:6px;transition:.2s}
+.search-box:focus-within{border-color:var(--amber-soft);box-shadow:0 0 0 3px rgba(251,146,60,.18)}
+.search-box input{border:none;outline:none;background:none;width:132px;font-size:13.5px;color:var(--ink)}
+.search-box input::placeholder{color:#b09a86}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;justify-content:center;
+  border-radius:999px;font-weight:600;font-size:14px;padding:10px 20px;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:linear-gradient(135deg,var(--amber),#ea7c1e);color:#fff8ee;box-shadow:0 6px 16px rgba(194,65,12,.28)}
+.btn-primary:hover{box-shadow:0 10px 22px rgba(194,65,12,.36);transform:translateY(-1px)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
+.btn-ghost:hover{border-color:var(--amber-soft);color:var(--amber-deep)}
+.btn-sm{padding:7px 14px;font-size:13px}
+.search-go{border-radius:50%;width:30px;height:30px;background:var(--amber);color:#fff;display:grid;place-items:center;font-size:13px}
+.nav-toggle{display:none;font-size:22px;padding:6px 10px;border-radius:10px;background:#fbe7cf;color:var(--amber-deep)}
+
+.search-feedback{font-size:12.5px;color:var(--amber-deep);background:#fff3e0;border-radius:10px;padding:6px 12px;margin:8px 0 0;display:none}
+.search-feedback.show{display:block}
+
+/* ============ 首屏 5:5 ============ */
+.hero{padding:52px 0 40px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-120px -10% auto auto;width:640px;height:640px;
+  background:radial-gradient(circle,rgba(251,191,36,.30),rgba(251,191,36,0) 68%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center;position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:1.5px;
+  color:var(--amber-deep);background:#fdecd6;border:1px solid #f6d4ae;border-radius:999px;padding:5px 14px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--amber);display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{font-size:clamp(30px,4.4vw,50px);line-height:1.18;font-weight:900;letter-spacing:-.5px;margin:18px 0 14px}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,#ea7c1e,#c2410c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{font-size:15.5px;color:var(--ink-soft);max-width:34em}
+.hero-lead strong{color:var(--amber-deep)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 26px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:460px}
+.stat-mini{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat-mini .n{font-size:21px;font-weight:800;color:var(--amber-deep);line-height:1.1}
+.stat-mini .n small{font-size:12px;font-weight:600;color:var(--ink-soft)}
+.stat-mini .t{font-size:11.5px;color:var(--ink-soft);margin-top:2px}
+
+.hero-visual{position:relative}
+.hero-frame{border-radius:26px;overflow:hidden;box-shadow:0 26px 50px rgba(122,65,20,.22);border:6px solid #fff;position:relative}
+.hero-frame img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-badge{
+  position:absolute;left:18px;top:18px;background:rgba(42,28,18,.72);color:#ffe9c8;
+  font-size:12px;padding:5px 12px;border-radius:999px;backdrop-filter:blur(4px);letter-spacing:.5px;
+}
+.hero-play{
+  position:absolute;inset:auto 18px 18px auto;background:rgba(255,250,243,.94);border-radius:999px;
+  padding:9px 18px 9px 12px;display:flex;align-items:center;gap:9px;font-size:13px;font-weight:700;color:var(--amber-deep);
+  box-shadow:0 8px 20px rgba(0,0,0,.18);
+}
+.hero-play i{
+  width:26px;height:26px;border-radius:50%;background:var(--amber);color:#fff;display:grid;place-items:center;font-size:10px;
+}
+.hero-caption{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-soft);margin-top:12px;padding:0 4px;gap:10px}
+
+/* ============ 通用板块 ============ */
+.section{padding:54px 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:30px;flex-wrap:wrap}
+.section-head .kicker{font-size:12.5px;letter-spacing:2px;color:var(--amber);font-weight:700}
+.section-head h2{font-size:clamp(23px,2.8vw,31px);font-weight:800;letter-spacing:-.3px;margin-top:4px}
+.section-head p{color:var(--ink-soft);font-size:14px;max-width:42em;margin-top:6px}
+.section-head .more{font-size:13.5px;color:var(--amber-deep);font-weight:700;white-space:nowrap;border-bottom:2px solid #f0c08a;padding-bottom:2px}
+
+/* 焦点 + 视频列表 视频区布局：一幅重点大图 + 文字列表 */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:start}
+.focus-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.focus-main:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(122,65,20,.16)}
+.focus-main figure{position:relative}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-main .tagline{position:absolute;left:14px;top:14px;background:var(--amber);color:#fff;font-size:12px;padding:4px 11px;border-radius:999px;font-weight:700}
+.focus-body{padding:20px 22px 22px}
+.focus-body h3{font-size:20px;line-height:1.4;font-weight:800;margin-bottom:8px}
+.focus-body p{font-size:14px;color:var(--ink-soft)}
+.focus-meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12.5px;color:var(--ink-soft);margin-top:14px}
+.chip{background:#fdecd6;color:var(--amber-deep);border-radius:6px;padding:2px 9px;font-size:11.5px;font-weight:600}
+.chip-gray{background:#f2ece4;color:#7a6a58}
+
+.video-list{display:flex;flex-direction:column;gap:14px}
+.video-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 17px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;
+  transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.video-item:hover{border-color:#f3c896;transform:translateX(3px);box-shadow:0 8px 20px rgba(122,65,20,.09)}
+.video-item h3{font-size:15.5px;font-weight:700;line-height:1.45}
+.video-item h3 a:hover{color:var(--amber-deep)}
+.video-item .desc{font-size:12.8px;color:var(--ink-soft);margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.video-foot{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:#94806c;margin-top:7px;align-items:center}
+.video-ops{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.op-btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--ink-soft);border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:#fff;transition:.2s}
+.op-btn:hover{border-color:var(--amber-soft);color:var(--amber-deep)}
+.op-btn.liked{background:#fdecd6;border-color:var(--amber-soft);color:var(--amber-deep);font-weight:700}
+.op-btn.saved{background:#fff2e0;border-color:#f6b26b;color:var(--amber-deep);font-weight:700}
+
+/* ============ 关键词解析 ============ */
+.analysis{background:linear-gradient(180deg,#fffaf3,#fdf1e2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis-inner{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:44px;align-items:start}
+.analysis h2{font-size:clamp(23px,2.8vw,31px);font-weight:800;margin-bottom:6px}
+.analysis .kicker{font-size:12.5px;letter-spacing:2px;color:var(--amber);font-weight:700}
+.analysis h3{font-size:17.5px;font-weight:800;margin:24px 0 8px;color:var(--amber-deep);display:flex;align-items:center;gap:9px}
+.analysis h3::before{content:"";width:9px;height:9px;background:var(--honey);border-radius:3px;display:inline-block;flex:0 0 auto}
+.analysis p{font-size:14.5px;color:#4d3b2c;margin-bottom:6px;text-align:justify}
+.analysis p b{color:var(--amber-deep)}
+.analysis-aside{position:sticky;top:calc(var(--header-h) + 16px);display:flex;flex-direction:column;gap:16px}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.aside-card h4{font-size:14.5px;font-weight:800;margin-bottom:10px;color:var(--amber-deep)}
+.aside-list li{display:flex;justify-content:space-between;font-size:13px;color:var(--ink-soft);padding:6px 0;border-bottom:1px dashed #f0e0cd}
+.aside-list li:last-child{border-bottom:none}
+.aside-list b{color:var(--amber-deep);font-weight:700}
+.aside-quote{font-size:13.5px;color:var(--ink-soft);line-height:1.9;border-left:3px solid var(--honey);padding-left:12px}
+
+/* ============ 专题 ============ */
+.topics-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.topic-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(122,65,20,.15)}
+.topic-card.feature{background:linear-gradient(160deg,#fff4e4,#ffe7c9);border-color:#f4c691}
+.topic-top{padding:20px 20px 0}
+.topic-card figure img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.topic-inner{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.topic-status{font-size:11.5px;font-weight:700;color:#166534;background:#dcfce7;border-radius:6px;padding:2px 9px;align-self:flex-start}
+.topic-status.soon{color:#9a3412;background:#ffedd5}
+.topic-inner h3{font-size:17px;font-weight:800;line-height:1.45}
+.topic-inner .topic-desc{font-size:13px;color:var(--ink-soft)}
+.topic-items{display:flex;flex-direction:column;gap:7px;margin-top:2px}
+.topic-items li{font-size:12.8px;color:#5f4e3e;display:flex;gap:8px;align-items:flex-start}
+.topic-items li::before{content:"▸";color:var(--amber);font-weight:800;line-height:1.5}
+
+/* ============ 创作者 双列简介 ============ */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;transition:border-color .2s,box-shadow .2s}
+.author-card:hover{border-color:#f3c896;box-shadow:0 12px 28px rgba(122,65,20,.11)}
+.avatar{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:20px;flex:0 0 auto;letter-spacing:1px}
+.a1{background:linear-gradient(135deg,#ea7c1e,#c2410c)}
+.a2{background:linear-gradient(135deg,#d97706,#92400e)}
+.a3{background:linear-gradient(135deg,#0d9488,#115e59)}
+.a4{background:linear-gradient(135deg,#7c3aed,#5b21b6)}
+.a5{background:linear-gradient(135deg,#be123c,#881337)}
+.a6{background:linear-gradient(135deg,#2563eb,#1e3a8a)}
+.author-main h3{font-size:16px;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-main .field{font-size:11.5px;font-weight:700;color:var(--amber-deep);background:#fdecd6;padding:2px 9px;border-radius:6px}
+.author-main .bio{font-size:13px;color:var(--ink-soft);margin-top:7px}
+.author-nums{display:flex;gap:16px;font-size:12px;color:#94806c;margin-top:9px;flex-wrap:wrap}
+.author-nums b{color:var(--amber-deep)}
+.author-link{font-size:12.5px;color:var(--amber-deep);font-weight:700;margin-top:8px;display:inline-block}
+
+/* ============ 评论 双列短评 ============ */
+.comments{background:#fffaf3}
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.comment-card{background:#fff;border:1px solid var(--line);border-left:4px solid var(--amber-soft);border-radius:12px;padding:16px 18px}
+.comment-card .c-head{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:700;color:var(--amber-deep)}
+.comment-card .c-head .mini-av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12px;font-weight:700}
+.comment-card p{font-size:13.5px;color:#4d3b2c;margin-top:8px}
+.comment-card .c-time{font-size:11.5px;color:#a4907c;margin-top:8px}
+.rating-summary{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:22px;flex-wrap:wrap}
+.rating-big{font-size:38px;font-weight:900;color:var(--amber-deep);line-height:1}
+.rating-bars{flex:1 1 240px;display:flex;flex-direction:column;gap:5px;min-width:200px}
+.rating-bars .bar{height:7px;background:#f2ece4;border-radius:99px;overflow:hidden}
+.rating-bars .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--honey),var(--amber))}
+.rating-bars .bar-row{display:flex;align-items:center;gap:8px;font-size:11.5px;color:#94806c}
+
+/* ============ 企业动态 ============ */
+.news-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.news-item{display:grid;grid-template-columns:112px minmax(0,1fr) auto;gap:18px;align-items:center;padding:18px 22px;border-bottom:1px solid #f6e8d7;transition:background .2s}
+.news-item:last-child{border-bottom:none}
+.news-item:hover{background:#fff8ee}
+.news-date{font-size:12.5px;color:var(--amber-deep);font-weight:700}
+.news-date span{display:block;font-size:11px;color:#a4907c;font-weight:400}
+.news-item h3{font-size:15px;font-weight:700}
+.news-item p{font-size:12.8px;color:var(--ink-soft);margin-top:3px}
+.news-arrow{color:var(--amber-soft);font-size:18px}
+
+/* ============ FAQ ============ */
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:border-color .2s}
+details.faq[open]{border-color:#f3c896;box-shadow:0 8px 20px rgba(122,65,20,.08)}
+details.faq summary{list-style:none;cursor:pointer;font-size:14.5px;font-weight:700;padding:15px 0;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--amber);font-size:19px;font-weight:400;flex:0 0 auto}
+details.faq[open] summary::after{content:"−"}
+details.faq p{font-size:13.3px;color:var(--ink-soft);padding-bottom:16px;line-height:1.8}
+
+/* ============ 合作墙 ============ */
+.partners{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.partner{background:#fff;border:1px dashed #e8d1b4;border-radius:12px;padding:18px 10px;text-align:center;font-size:13px;font-weight:700;color:#8a7358;transition:.2s}
+.partner:hover{background:#fff5e6;color:var(--amber-deep);border-style:solid}
+
+/* ============ 投稿/联系 ============ */
+.cta-band{background:linear-gradient(120deg,#9a3412,#c2410c 55%,#d97706);color:#fff7ec;border-radius:24px;padding:38px 40px;display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px;align-items:center;box-shadow:0 22px 44px rgba(154,52,18,.28)}
+.cta-band h2{font-size:clamp(21px,2.6vw,28px);font-weight:900;margin-bottom:8px}
+.cta-band p{font-size:14px;opacity:.9;max-width:40em}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-light{background:#fff7ec;color:var(--amber-deep)}
+.btn-outline-light{border:1px solid rgba(255,247,236,.6);color:#fff7ec}
+.btn-outline-light:hover{background:rgba(255,247,236,.14)}
+
+/* ============ 页脚 ============ */
+.site-footer{background:#241812;color:#cbb5a2;padding:52px 0 26px;margin-top:12px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:32px}
+.footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.footer-brand .brand-mark{box-shadow:none}
+.footer-brand .brand-name{color:#ffeeda;font-size:18px}
+.site-footer h4{color:#ffe4c2;font-size:14px;margin-bottom:12px;font-weight:700}
+.site-footer li{font-size:13px;margin-bottom:8px;color:#b9a290}
+.site-footer li a:hover{color:#ffd8a8}
+.footer-desc{font-size:12.8px;line-height:1.85;color:#a9907d;max-width:30em}
+.footer-bottom{border-top:1px solid #3a281e;margin-top:34px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#92806f}
+.footer-bottom a:hover{color:#ffd8a8}
+
+/* ============ 浮动工具 ============ */
+.fab-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--amber);color:#fff;display:grid;place-items:center;font-size:18px;
+  box-shadow:0 10px 24px rgba(194,65,12,.4);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.fab-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#241812;color:#ffe9c8;font-size:13.5px;padding:10px 22px;border-radius:999px;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ 弹窗 ============ */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(36,24,18,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:110;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fffaf3;border-radius:20px;max-width:520px;width:100%;padding:28px 28px 24px;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;max-height:88vh;overflow:auto;
+  animation:popIn .22s ease;
+}
+@keyframes popIn{from{transform:translateY(14px);opacity:.4}to{transform:none;opacity:1}}
+.modal h3{font-size:19px;font-weight:800;margin-bottom:8px;color:var(--amber-deep)}
+.modal p{font-size:13.5px;color:var(--ink-soft);margin-bottom:14px}
+.modal label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#5f4e3e}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13.5px;font-family:inherit;background:#fff;outline:none;color:var(--ink)}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber-soft);box-shadow:0 0 0 3px rgba(251,146,60,.16)}
+.modal textarea{resize:vertical;min-height:84px}
+.modal .modal-actions{display:flex;gap:10px;margin-top:18px;justify-content:flex-end;flex-wrap:wrap}
+.modal-close{position:absolute;right:16px;top:14px;font-size:20px;color:#a4907c;line-height:1}
+.modal-close:hover{color:var(--amber-deep)}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.share-chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:13px;transition:.2s}
+.share-chip:hover{border-color:var(--amber-soft);background:#fff2e0;color:var(--amber-deep)}
+
+/* ============ 响应式 ============ */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-visual{order:-1}
+  .focus-grid{grid-template-columns:1fr}
+  .analysis-inner{grid-template-columns:1fr;gap:26px}
+  .analysis-aside{position:static}
+  .topics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .author-grid{grid-template-columns:1fr}
+  .comment-grid{grid-template-columns:1fr}
+  .partners{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cta-band{grid-template-columns:1fr;padding:30px 26px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .faq-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  :root{--header-h:104px}
+  .main-nav{display:none;flex-basis:100%;order:5;padding:10px 0 4px;gap:2px}
+  .main-nav.open{display:flex}
+  .main-nav a{background:#fff6ea;flex:1 1 42%;text-align:center}
+  .nav-toggle{display:grid;place-items:center}
+  .header-tools{margin-left:auto}
+  .search-box input{width:104px}
+  .brand-name{font-size:17px}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:8px;max-width:none}
+  .news-item{grid-template-columns:1fr;gap:6px}
+  .news-arrow{display:none}
+  .topics-grid{grid-template-columns:1fr}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .video-item{grid-template-columns:1fr}
+  .video-ops{flex-direction:row;align-items:center;flex-wrap:wrap}
+  .section{padding:40px 0}
+  .notice-track{animation:none}
+  .notice-bar .wrap{overflow-x:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-zone">
+  <!-- 公告条 -->
+  <div class="notice-bar" id="noticeBar">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <div class="notice-track">
+        <span><b>新增</b>「寒冬村口开麦」第 12 场现场实录已上线，含 6 首完整曲目</span>
+        <span><b>报名</b>春耕麦田音乐季创作者征集开启，截止 12 月 20 日</span>
+        <span><b>更新</b>创作者扶持计划第三期名单公示，新增 18 位乡村歌手</span>
+        <span><b>投票</b>年度最受欢迎村晚现场投票通道已开放</span>
+        <span><b>新增</b>「寒冬村口开麦」第 12 场现场实录已上线，含 6 首完整曲目</span>
+        <span><b>报名</b>春耕麦田音乐季创作者征集开启，截止 12 月 20 日</span>
+        <span><b>更新</b>创作者扶持计划第三期名单公示，新增 18 位乡村歌手</span>
+        <span><b>投票</b>年度最受欢迎村晚现场投票通道已开放</span>
+      </div>
+      <button class="notice-close" id="noticeClose" aria-label="关闭公告条">×</button>
+    </div>
+  </div>
+
+  <!-- 页头 -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="农村一丝不拉演唱会官网首页">
+        <span class="brand-mark">村</span>
+        <span>
+          <span class="brand-name">农村一丝不拉演唱会</span>
+          <span class="brand-sub">官网 · 乡村舞台现场</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#videos">现场视频</a>
+        <a href="#analysis">品牌解读</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#comments">观众口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">常见问题</a>
+        <a href="#join">投稿报名</a>
+      </nav>
+      <div class="header-tools">
+        <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+          <input type="search" id="searchInput" placeholder="搜索现场、歌手、专题" aria-label="输入关键词搜索">
+          <button class="search-go" type="submit" aria-label="搜索">⌕</button>
+        </form>
+        <a class="btn btn-primary btn-sm" href="#join">我要投稿</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="search-feedback" id="searchFeedback" role="status"></p>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>官方网站 · 乡村舞台现场品牌</span>
+        <h1 id="heroTitle">农村一丝不拉演唱会：<em>把村口唱成舞台</em></h1>
+        <p class="hero-lead">
+          作为专注乡村舞台现场的<strong>视频品牌</strong>与<strong>官网</strong>平台，我们持续记录田埂边、晒谷场、老槐树下的真实开麦时刻。
+          从草根歌手到返乡青年，从一把木吉他一盏白炽灯，到整村人围坐的合唱——
+          农村一丝不拉演唱会为企业与创作者搭建高品质内容生态，让原创、正版、高清的乡村现场被更多人看见。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">▶ 观看最新现场</a>
+          <a class="btn btn-ghost" href="#creators">认识创作者</a>
+          <a class="btn btn-ghost" href="#join">报名上台</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-mini"><div class="n">1,286<small> 场</small></div><div class="t">累计线下现场</div></div>
+          <div class="stat-mini"><div class="n">4,700<small> 万</small></div><div class="t">全站播放量</div></div>
+          <div class="stat-mini"><div class="n">312<small> 位</small></div><div class="t">签约创作者</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23b45309'/%3E%3Cstop offset='.45' stop-color='%23ea7c1e'/%3E%3Cstop offset='1' stop-color='%23fbbf24'/%3E%3C/linearGradient%3E%3ClinearGradient id='ground' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%235c3a1e'/%3E%3Cstop offset='1' stop-color='%232a1c12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='620' cy='140' r='70' fill='%23fff3c4' opacity='.9'/%3E%3Cg fill='%237c4a1e' opacity='.75'%3E%3Cpath d='M0 320 L120 250 L240 315 L360 245 L480 312 L600 250 L800 320 L800 360 L0 360 Z'/%3E%3C/g%3E%3Crect y='350' width='800' height='200' fill='url(%23ground)'/%3E%3Cg%3E%3Crect x='80' y='300' width='12' height='60' fill='%23341d0a'/%3E%3Ccircle cx='86' cy='292' r='26' fill='%23fde68a' opacity='.85'/%3E%3Ccircle cx='86' cy='292' r='14' fill='%23fef3c7'/%3E%3C/g%3E%3Cg%3E%3Crect x='700' y='310' width='10' height='50' fill='%23341d0a'/%3E%3Ccircle cx='705' cy='304' r='20' fill='%23fde68a' opacity='.8'/%3E%3C/g%3E%3Cg fill='%23241108'%3E%3Cellipse cx='400' cy='468' rx='58' ry='10' opacity='.4'/%3E%3Crect x='376' y='378' width='48' height='84' rx='16'/%3E%3Ccircle cx='400' cy='356' r='26'/%3E%3Crect x='428' y='392' width='14' height='46' rx='7' transform='rotate(-14 428 392)'/%3E%3Crect x='352' y='398' width='40' height='12' rx='6'/%3E%3C/g%3E%3Cg fill='%231f130b' opacity='.85'%3E%3Cg transform='translate(200,432)'%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Crect x='-16' y='18' width='32' height='40' rx='14'/%3E%3C/g%3E%3Cg transform='translate(262,446)'%3E%3Ccircle cx='0' cy='0' r='18'/%3E%3Crect x='-15' y='16' width='30' height='36' rx='13'/%3E%3C/g%3E%3Cg transform='translate(540,438)'%3E%3Ccircle cx='0' cy='0' r='19'/%3E%3Crect x='-16' y='17' width='32' height='38' rx='14'/%3E%3C/g%3E%3Cg transform='translate(600,450)'%3E%3Ccircle cx='0' cy='0' r='17'/%3E%3Crect x='-14' y='15' width='28' height='34' rx='12'/%3E%3C/g%3E%3Cg transform='translate(478,448)'%3E%3Ccircle cx='0' cy='0' r='18'/%3E%3Crect x='-15' y='16' width='30' height='36' rx='13'/%3E%3C/g%3E%3C/g%3E%3Cg stroke='%23fde68a' stroke-width='2' fill='none' opacity='.7'%3E%3Cpath d='M340 300 q60 -40 120 0'/%3E%3Cpath d='M320 282 q80 -54 160 0'/%3E%3C/g%3E%3C/svg%3E"
+               alt="黄昏晒谷场上村民围坐，一位歌手站在灯泡下开唱" width="800" height="550">
+          <span class="hero-badge">最新实录 · 第 12 场</span>
+          <a class="hero-play" href="#videos"><i>▶</i>村口开麦现场</a>
+        </div>
+        <div class="hero-caption">
+          <span>拍摄地：皖南 · 梅溪村晒谷场</span>
+          <span>时长 18:42 · 高清 1080P</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频区 -->
+  <section class="section" id="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">SITE · 现场精选</span>
+          <h2 id="videosTitle">农村一丝不拉演唱会 本周现场与热门视频</h2>
+          <p>精选真实乡村舞台实录：不修音、不搭景，只把村里的夜晚原样留下。每条都标好作者、标签与数据，方便你按兴趣继续看。</p>
+        </div>
+        <a class="more" href="#join">投稿你的现场 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <figure>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 405'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230f172a'/%3E%3Cstop offset='1' stop-color='%233b2a1a'/%3E%3C/linearGradient%3E%3CradialGradient id='lamp'%3E%3Cstop offset='0' stop-color='%23fef3c7'/%3E%3Cstop offset='1' stop-color='%23f59e0b' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='720' height='405' fill='url(%23g1)'/%3E%3Ccircle cx='360' cy='90' r='150' fill='url(%23lamp)'/%3E%3Crect x='352' y='0' width='6' height='70' fill='%23ca8a04'/%3E%3Ccircle cx='355' cy='78' r='16' fill='%23fef9c3'/%3E%3Cg fill='%231f130b'%3E%3Crect x='330' y='220' width='50' height='95' rx='16'/%3E%3Ccircle cx='355' cy='196' r='28'/%3E%3Crect x='296' y='248' width='34' height='13' rx='6'/%3E%3Crect x='388' y='236' width='10' height='58' rx='5' transform='rotate(16 388 236)'/%3E%3C/g%3E%3Cg fill='%23110b06' opacity='.92'%3E%3Cg transform='translate(120,360)'%3E%3Ccircle cx='0' cy='0' r='24'/%3E%3Crect x='-19' y='21' width='38' height='48' rx='16'/%3E%3C/g%3E%3Cg transform='translate(196,376)'%3E%3Ccircle cx='0' cy='0' r='21'/%3E%3Crect x='-17' y='19' width='34' height='42' rx='15'/%3E%3C/g%3E%3Cg transform='translate(540,368)'%3E%3Ccircle cx='0' cy='0' r='23'/%3E%3Crect x='-18' y='20' width='36' height='46' rx='15'/%3E%3C/g%3E%3Cg transform='translate(614,380)'%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Crect x='-16' y='18' width='32' height='40' rx='14'/%3E%3C/g%3E%3Cg transform='translate(462,382)'%3E%3Ccircle cx='0' cy='0' r='19'/%3E%3Crect x='-16' y='17' width='32' height='38' rx='13'/%3E%3C/g%3E%3C/g%3E%3Cg stroke='%2334d399' stroke-width='2' fill='none' opacity='.5'%3E%3Cpath d='M40 60 h60 v34 h-60 z'/%3E%3Cpath d='M100 77 h120'/%3E%3C/g%3E%3C/svg%3E"
+                 alt="寒夜老屋前悬挂灯泡下，歌手对着话筒演唱的现场画面" width="720" height="405">
+            <span class="tagline">本周焦点</span>
+          </figure>
+          <div class="focus-body">
+            <h3>寒夜村口开麦：一把旧吉他与六个不愿散场的人</h3>
+            <p>零下的皖南，白炽灯泡挂在门梁上，歌手阿禾把《外婆的澎湖湾》改成了方言版。视频收录了整场 18 分钟的完整现场，包括冷得发抖的手指、围观的狗，以及最后全村人的合唱。</p>
+            <div class="focus-meta">
+              <span><span class="chip">现场实录</span></span>
+              <span><span class="chip chip-gray">方言改编</span></span>
+              <span>作者：阿禾在麦田</span>
+              <span>播放 82.4 万</span>
+              <span>点赞 3.6 万</span>
+            </div>
+            <div class="video-ops" style="flex-direction:row;margin-top:14px">
+              <button class="op-btn" data-like aria-pressed="false">♡ <span class="like-num">36,120</span></button>
+              <button class="op-btn" data-save aria-pressed="false">☆ 收藏</button>
+              <button class="op-btn" data-share>↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="video-list">
+          <article class="video-item">
+            <div>
+              <h3><a href="#videos">晒谷场上的《二月里来》：全村合唱版</a></h3>
+              <div class="desc">秋收后的晒谷场，三十多个村民自发加入副歌，孩子在谷堆上打节拍。</div>
+              <div class="video-foot">
+                <span class="chip">合唱现场</span><span>老周与秧歌队</span><span>播放 51.2 万</span><span>点赞 2.8 万</span>
+              </div>
+            </div>
+            <div class="video-ops">
+              <button class="op-btn" data-like aria-pressed="false">♡ <span class="like-num">28,140</span></button>
+              <button class="op-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="video-item">
+            <div>
+              <h3><a href="#videos">返乡青年把唢呐吹进了流行歌里</a></h3>
+              <div class="desc">95 后唢呐手小楼，用传统乐器重编《孤勇者》，村口大爷听得直拍腿。</div>
+              <div class="video-foot">
+                <span class="chip">器乐改编</span><span>小楼不吹牛</span><span>播放 46.8 万</span><span>点赞 2.3 万</span>
+              </div>
+            </div>
+            <div class="video-ops">
+              <button class="op-btn" data-like aria-pressed="false">♡ <span class="like-num">23,860</span></button>
+              <button class="op-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="video-item">
+            <div>
+              <h3><a href="#videos">灶房里的清唱：母亲教我的一段小调</a></h3>
+              <div class="desc">柴火噼啪作响，两代人在灶台前对唱，没有伴奏也没有脚本。</div>
+              <div class="video-foot">
+                <span class="chip">家庭记录</span><span>桂英婶的灶房</span><span>播放 39.5 万</span><span>点赞 2.1 万</span>
+              </div>
+            </div>
+            <div class="video-ops">
+              <button class="op-btn" data-like aria-pressed="false">♡ <span class="like-num">21,004</span></button>
+              <button class="op-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="video-item">
+            <div>
+              <h3><a href="#videos">麦田边的露天电影前奏曲</a></h3>
+              <div class="desc">放映机还没亮，孩子们先登台唱了三首歌，这是村里固定的开场仪式。</div>
+              <div class="video-foot">
+                <span class="chip">在地文化</span><span>梅溪放映员</span><span>播放 33.1 万</span><span>点赞 1.7 万</span>
+              </div>
+            </div>
+            <div class="video-ops">
+              <button class="op-btn" data-like aria-pressed="false">♡ <span class="like-num">17,540</span></button>
+              <button class="op-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="video-item">
+            <div>
+              <h3><a href="#videos">拖拉机旁的和声：三位农机手的午休演出</a></h3>
+              <div class="desc">午休二十分钟，三台拖拉机当背景板，唱完继续下地。</div>
+              <div class="video-foot">
+                <span class="chip">日常记录</span><span>农机手老陈</span><span>播放 28.9 万</span><span>点赞 1.4 万</span>
+              </div>
+            </div>
+            <div class="video-ops">
+              <button class="op-btn" data-like aria-pressed="false">♡ <span class="like-num">14,260</span></button>
+              <button class="op-btn" data-save aria-pressed="false">☆ 收藏</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="analysis" id="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap section" style="padding-top:48px;padding-bottom:48px">
+      <div class="analysis-inner">
+        <div>
+          <span class="kicker">BRAND · 品牌解读</span>
+          <h2 id="analysisTitle">农村一丝不拉演唱会：一个视频品牌如何记录乡村现场</h2>
+          <p>农村一丝不拉演唱会不是一个猎奇标签，而是一套持续运营的乡村舞台现场记录体系。作为官方网站，我们把镜头交给村里人，把舞台交还给村口，让每一次开麦都有被高清保存的机会。</p>
+
+          <h3>从村口的一次开麦，到可被检索的现场档案</h3>
+          <p>最早的素材来自一台旧手机：晒谷场上摆了张方凳，歌手站在灯泡下唱了两首黄梅戏，围观的老人搬着小板凳不肯走。我们把这段 6 分钟的视频剪出来，没有加滤镜，也没有配乐，只保留风声、狗叫和掌声。上线后评论区涌进来大量留言，很多人说想起了自己村口的夏天。这让我们意识到，<b>农村一丝不拉演唱会</b>真正的价值不在“土”与“奇”，而在于它提供了一种<b>真实、温暖、可持续</b>的观看体验——观众看的不是表演技巧，而是自己熟悉的生活被认真对待的样子。</p>
+          <p>基于这个判断，我们把内容拆成四类固定现场：晒谷场大舞台、灶房清唱、田间地头随唱、村晚完整场。每一类都配有拍摄须知、收音标准和成片格式，创作者按模板投稿即可进入官方频道。作为企业，我们并不追求场场爆款，而是希望做到三年、五年之后，依然能按村子、按年份、按歌手检索到这些现场，让它成为一份可以翻阅的乡村声音档案。</p>
+
+          <h3>品牌、平台与内容生态：三层结构如何运转</h3>
+          <p>从结构上看，这家视频品牌由三层组成。第一层是<b>内容生产</b>：签约创作者与在地拍摄者负责完成现场录制，平台提供拍摄手册、收音建议和后期模板，降低普通村民的上手门槛。第二层是<b>内容治理</b>：所有上传内容经过人工复核，重点核对授权、歌词版权与出镜同意，确保正版、合规；涉及未成年人出镜的素材一律做模糊处理。第三层是<b>内容分发</b>：官网、社区与专题企划三条路径并行，热点现场进入焦点位，长线内容进入专题库，新人作品进入新人榜，形成多元而包容的展示机会。</p>
+          <p>这套结构让我们与常见的短视频账号区分开来：我们更在意<b>内容生态</b>的完整度，而不是单条数据的起伏。一个村子今年只产出一条现场也没关系，只要它被妥善归档、被需要的人看到，就是有效内容。正是这种“以记录为先”的思路，让平台在行业观察者眼中成为乡村音乐垂直领域中值得信赖的样本，也让不少企业与地方文旅机构主动前来洽谈合作。</p>
+
+          <h3>创作者、企业与观众：三方关系里的品质坚持</h3>
+          <p>对创作者，我们坚持三件事：署名清晰、分成透明、成长可预期。每一位签约歌手都有自己的主页，作品数、粉丝数、擅长领域一目了然；平台按季度公布扶持名单，提供设备借用与拍摄培训。对企业合作方，我们坚持现场真实性优先于商业植入，任何品牌元素都不能打断演唱本身，这是品质底线。对观众，我们坚持不修音、不摆拍、不编造故事，评论区不做过度运营，让口碑自然生长。</p>
+          <p>我们很清楚，乡村题材最容易被过度浪漫化或过度消费。因此在选题会上，团队会反复确认一个问题：这个现场如果没有人拍，它是否依然成立？只有答案是肯定的，我们才开机。这种略显笨拙的坚持，让<b>农村一丝不拉演唱会</b>在两年里积累了 1,286 场线下现场、4,700 万次播放，也让“匠心”这个词有了具体的重量：它是凌晨三点还在对齐音轨的剪辑师，是雨天护着设备的拍摄者，是愿意为一句方言歌词反复确认的老人。</p>
+
+          <h3>为什么这个视频品牌值得长期关注</h3>
+          <p>因为乡村正在变化。年轻人返乡、老屋翻修、直播进村、农产品出山，这些变化需要一个稳定的影像出口。我们希望成为那个出口：既记录热闹的村晚，也记录一个人对着空院子唱完的整首歌；既服务企业品牌传播，也服务一个普通村民的纪念需求。<b>用户至上</b>不是口号，它体现在不把观众当流量，不把村民当素材。</p>
+          <p>未来一年，我们将继续推进三件事：把现场档案按地域整理成可检索地图；开放创作灵感与脚本模板，帮助更多新手完成第一支乡村现场；与地方文化机构合作，为民间小调、劳动号子做系统性采集。如果你也相信村口那盏灯泡值得被认真拍下来，欢迎通过官网投稿入口加入我们——这个内容生态的下一段，正在你的村子里等着开机。</p>
+        </div>
+
+        <aside class="analysis-aside">
+          <div class="aside-card">
+            <h4>品牌核心数据</h4>
+            <ul class="aside-list">
+              <li><span>线下现场场次</span><b>1,286 场</b></li>
+              <li><span>全站累计播放</span><b>4,700 万</b></li>
+              <li><span>签约创作者</span><b>312 位</b></li>
+              <li><span>覆盖村落</span><b>186 个</b></li>
+              <li><span>内容复核通过率</span><b>96.4%</b></li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h4>运营原则</h4>
+            <p class="aside-quote">“如果这个现场没有人拍，它是否依然成立？答案肯定，我们才开机。”</p>
+            <p class="aside-quote" style="margin-top:10px">“不修音、不摆拍、不编造故事，口碑靠现场自己说话。”</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="section" id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">SERIES · 专题企划</span>
+          <h2 id="topicsTitle">农村一丝不拉演唱会 专题企划与年度现场</h2>
+          <p>三个正在更新的专题，把散落的现场串成可以追的故事线。</p>
+        </div>
+        <a class="more" href="#news">查看更新日志 →</a>
+      </div>
+      <div class="topics-grid">
+        <article class="topic-card feature">
+          <figure>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Cdefs%3E%3ClinearGradient id='m1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fbbf24'/%3E%3Cstop offset='1' stop-color='%23b45309'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='270' fill='url(%23m1)'/%3E%3Ccircle cx='390' cy='56' r='34' fill='%23fffbeb' opacity='.9'/%3E%3Cg stroke='%23fde68a' stroke-width='4' fill='none' opacity='.85'%3E%3Cpath d='M0 190 q60 -26 120 0 t120 0 t120 0 t120 0'/%3E%3Cpath d='M0 220 q60 -26 120 0 t120 0 t120 0 t120 0'/%3E%3C/g%3E%3Cg fill='%2378350f'%3E%3Crect x='70' y='150' width='8' height='46'/%3E%3Ccircle cx='74' cy='144' r='15'/%3E%3Crect x='330' y='156' width='7' height='42'/%3E%3Ccircle cx='333' cy='151' r='13'/%3E%3C/g%3E%3Cg fill='%23451a03'%3E%3Ccircle cx='210' cy='152' r='17'/%3E%3Crect x='196' y='168' width='28' height='38' rx='12'/%3E%3Ccircle cx='268' cy='158' r='15'/%3E%3Crect x='255' y='172' width='26' height='34' rx='11'/%3E%3C/g%3E%3C/svg%3E"
+                 alt="麦田夕阳下三位村民站在田埂上演唱的剪影" width="480" height="270">
+          </figure>
+          <div class="topic-inner">
+            <span class="topic-status">更新中 · 已更 12 期</span>
+            <h3>寒冬村口开麦</h3>
+            <p class="topic-desc">整个冬天，我们把灯挂在村口，记录最冷的时候依然愿意开口的人。</p>
+            <ul class="topic-items">
+              <li>第 12 期：旧吉他与六个不愿散场的人</li>
+              <li>第 11 期：雪夜里的三首老歌</li>
+              <li>第 10 期：打工返乡者的第一支现场</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <div class="topic-top">
+            <span class="topic-status soon">即将上线 · 12 月 20 日</span>
+          </div>
+          <div class="topic-inner">
+            <h3>春耕麦田音乐季</h3>
+            <p class="topic-desc">面向全国乡村创作者征集的季度企划，入选现场将获得官方拍摄支持与首页推荐。</p>
+            <ul class="topic-items">
+              <li>征集对象：个人歌手、村晚团队、返乡青年</li>
+              <li>提交内容：3 分钟以内完整演唱现场</li>
+              <li>扶持内容：设备借用、剪辑培训、流量推荐</li>
+            </ul>
+            <a class="btn btn-primary btn-sm" href="#join" style="align-self:flex-start;margin-top:6px">立即报名</a>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <div class="topic-top">
+            <span class="topic-status">持续更新 · 已更 28 期</span>
+          </div>
+          <div class="topic-inner">
+            <h3>村晚完整场档案</h3>
+            <p class="topic-desc">按村落与年份归档的村晚全场记录，不剪节目单，保留主持、串场与谢幕。</p>
+            <ul class="topic-items">
+              <li>梅溪村 2026 年村晚 · 全场 2 小时 14 分</li>
+              <li>柳塘村 2026 年村晚 · 含秧歌与快板</li>
+              <li>石桥村 2025 年村晚 · 唢呐专场</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section class="section" id="creators" aria-labelledby="creatorsTitle" style="background:#fffaf3;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">CREATORS · 创作者矩阵</span>
+          <h2 id="creatorsTitle">农村一丝不拉演唱会 的签约创作者</h2>
+          <p>他们是歌手、乐手、放映员，也是村里最会张罗事的人。点开档案可以看到完整作品与擅长方向。</p>
+        </div>
+        <a class="more" href="#join">成为创作者 →</a>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar a1">禾</div>
+          <div class="author-main">
+            <h3>阿禾在麦田 <span class="field">民谣现场</span></h3>
+            <p class="bio">皖南梅溪村人，返乡第五年。擅长把方言揉进民谣，最常拍晒谷场与灶房清唱，坚持一条过不修音。她说村口的灯泡比舞台灯更好看。</p>
+            <div class="author-nums"><span>作品 <b>186</b></span><span>粉丝 <b>42.6万</b></span><span>入站 <b>3 年</b></span></div>
+            <a class="author-link" href="#videos" data-author="阿禾在麦田" data-bio="皖南梅溪村人，返乡第五年。擅长把方言揉进民谣，最常拍晒谷场与灶房清唱，坚持一条过不修音。">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a2">周</div>
+          <div class="author-main">
+            <h3>老周与秧歌队 <span class="field">合唱现场</span></h3>
+            <p class="bio">村晚总导演，带秧歌队二十多年。擅长组织全村合唱，能把三十个平时不敢开口的人排成整齐声部。他的现场永远有掌声和笑声。</p>
+            <div class="author-nums"><span>作品 <b>94</b></span><span>粉丝 <b>18.3万</b></span><span>入站 <b>2 年</b></span></div>
+            <a class="author-link" href="#videos" data-author="老周与秧歌队" data-bio="村晚总导演，带秧歌队二十多年。擅长组织全村合唱，能把三十个平时不敢开口的人排成整齐声部。">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a3">楼</div>
+          <div class="author-main">
+            <h3>小楼不吹牛 <span class="field">器乐改编</span></h3>
+            <p class="bio">95 后唢呐手，音乐院校毕业后回到镇上开了间小琴行。擅长用传统乐器改编流行歌，作品常被村民要求返场。他说唢呐不该只在红白事上响。</p>
+            <div class="author-nums"><span>作品 <b>142</b></span><span>粉丝 <b>29.8万</b></span><span>入站 <b>2 年</b></span></div>
+            <a class="author-link" href="#videos" data-author="小楼不吹牛" data-bio="95 后唢呐手，音乐院校毕业后回到镇上开了间小琴行。擅长用传统乐器改编流行歌，作品常被村民要求返场。">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a4">桂</div>
+          <div class="author-main">
+            <h3>桂英婶的灶房 <span class="field">家庭记录</span></h3>
+            <p class="bio">六十岁开始用手机拍视频，镜头几乎不出灶房。擅长记录两代人对唱、做饭时的随口哼唱。她说自己不懂拍摄，只知道柴火响的时候人最容易开口。</p>
+            <div class="author-nums"><span>作品 <b>73</b></span><span>粉丝 <b>15.2万</b></span><span>入站 <b>1 年</b></span></div>
+            <a class="author-link" href="#videos" data-author="桂英婶的灶房" data-bio="六十岁开始用手机拍视频，镜头几乎不出灶房。擅长记录两代人对唱、做饭时的随口哼唱。">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a5">陈</div>
+          <div class="author-main">
+            <h3>农机手老陈 <span class="field">日常记录</span></h3>
+            <p class="bio">开了十六年拖拉机，午休时爱哼两句。擅长在田间地头就地开唱，背景永远是农具和土路。他的视频里能听见真实的发动机声与风。</p>
+            <div class="author-nums"><span>作品 <b>58</b></span><span>粉丝 <b>9.6万</b></span><span>入站 <b>1 年</b></span></div>
+            <a class="author-link" href="#videos" data-author="农机手老陈" data-bio="开了十六年拖拉机，午休时爱哼两句。擅长在田间地头就地开唱，背景永远是农具和土路。">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a6">溪</div>
+          <div class="author-main">
+            <h3>梅溪放映员 <span class="field">在地文化</span></h3>
+            <p class="bio">乡村公益放映员，跑过八十多个村子。擅长记录露天电影开场前的自发演出，保存了大量村晚与节庆素材。他希望这些影像留给下一代看。</p>
+            <div class="author-nums"><span>作品 <b>211</b></span><span>粉丝 <b>23.7万</b></span><span>入站 <b>3 年</b></span></div>
+            <a class="author-link" href="#videos" data-author="梅溪放映员" data-bio="乡村公益放映员，跑过八十多个村子。擅长记录露天电影开场前的自发演出，保存了大量村晚与节庆素材。">查看作者档案 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section class="section comments" id="comments" aria-labelledby="commentsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">REVIEWS · 观众口碑</span>
+          <h2 id="commentsTitle">他们如何评价 农村一丝不拉演唱会</h2>
+          <p>来自观众、创作者与合作方的真实反馈，维度各不相同，口碑自然生长。</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="openComment">写一条短评</button>
+      </div>
+
+      <div class="rating-summary">
+        <div>
+          <div class="rating-big">4.8</div>
+          <div style="font-size:12px;color:#94806c">综合评分 / 5</div>
+        </div>
+        <div class="rating-bars">
+          <div class="bar-row"><span>5 星</span><div class="bar" style="flex:1"><i style="width:86%"></i></div><span>86%</span></div>
+          <div class="bar-row"><span>4 星</span><div class="bar" style="flex:1"><i style="width:9%"></i></div><span>9%</span></div>
+          <div class="bar-row"><span>3 星</span><div class="bar" style="flex:1"><i style="width:3%"></i></div><span>3%</span></div>
+          <div class="bar-row"><span>2 星及以下</span><div class="bar" style="flex:1"><i style="width:2%"></i></div><span>2%</span></div>
+        </div>
+        <div style="font-size:12.5px;color:#94806c;max-width:15em">共 12,860 条评价，来自官网与社区的真实观众</div>
+      </div>
+
+      <div class="comment-grid">
+        <article class="comment-card">
+          <div class="c-head"><span class="mini-av a1">林</span>林间听风</div>
+          <p>看完寒夜村口那期，突然想起小时候全村围着一台电视的夏天。没有华丽运镜，但每个细节都在，连狗叫都没剪掉。</p>
+          <div class="c-time">2026-11-28</div>
+        </article>
+        <article class="comment-card">
+          <div class="c-head"><span class="mini-av a2">一</span>一只稻穗</div>
+          <p>作为同行，我特别认可他们坚持不修音。现在很多乡村题材都拍得太精致了，反而假。这个平台至少让我相信现场是真实发生的。</p>
+          <div class="c-time">2026-11-26</div>
+        </article>
+        <article class="comment-card">
+          <div class="c-head"><span class="mini-av a3">梅</span>梅溪小学李老师</div>
+          <p>我们带学生做乡土课程，直接在官网上找村晚档案当教材。孩子第一次知道，自己村里的调子也能被高清记录下来，骄傲得不行。</p>
+          <div class="c-time">2026-11-24</div>
+        </article>
+        <article class="comment-card">
+          <div class="c-head"><span class="mini-av a4">合</span>合作方·文旅小柯</div>
+          <p>谈过几个乡村内容平台，这家的商业植入最克制。品牌元素不打断演唱，反而让合作看起来更专业，我们后续又续了一年。</p>
+          <div class="c-time">2026-11-21</div>
+        </article>
+        <article class="comment-card">
+          <div class="c-head"><span class="mini-av a5">返</span>返乡青年小吴</div>
+          <p>投稿流程比想象中简单，发了三段手机拍的素材，一周后收到拍摄手册和收音建议。虽然我的视频还没上线，但已经学到不少。</p>
+          <div class="c-time">2026-11-19</div>
+        </article>
+        <article class="comment-card">
+          <div class="c-head"><span class="mini-av a6">城</span>城市里的老张</div>
+          <p>唯一的建议是专题更新再快一点。不过话说回来，慢也有慢的好处，每次更新都挺值得等，质量在线。</p>
+          <div class="c-time">2026-11-17</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">NEWS · 企业动态</span>
+          <h2 id="newsTitle">农村一丝不拉演唱会 官方发布与更新日志</h2>
+          <p>品牌资讯、合作进展与内容更新，第一时间在官网同步。</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="openFeedback">问题反馈</button>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026-11-30<span>官方发布</span></div>
+          <div>
+            <h3>寒冬村口开麦专题第 12 期上线，收录 6 首完整曲目</h3>
+            <p>本期前往皖南梅溪村，采用双机位记录零下现场，成片包含完整谢幕。</p>
+          </div>
+          <span class="news-arrow">→</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-27<span>合作进展</span></div>
+          <div>
+            <h3>与三地文化馆达成乡村影像共建合作</h3>
+            <p>未来一年将共同采集民间小调与劳动号子，成果并入官网档案地图。</p>
+          </div>
+          <span class="news-arrow">→</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-22<span>创作者计划</span></div>
+          <div>
+            <h3>创作者扶持计划第三期名单公示，新增 18 位乡村歌手</h3>
+            <p>入选者将获得设备借用、拍摄培训与季度流量推荐。</p>
+          </div>
+          <span class="news-arrow">→</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-15<span>产品更新</span></div>
+          <div>
+            <h3>官网现场档案新增按地域与年份检索</h3>
+            <p>支持按村落名称、演唱形式、录制年份组合筛选，移动端同步上线。</p>
+          </div>
+          <span class="news-arrow">→</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 合作墙 -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#fffaf3;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">FAQ · 帮助中心</span>
+          <h2 id="faqTitle">关于 农村一丝不拉演唱会 的常见问题</h2>
+          <p>投稿、授权、合作与观看，最常被问到的几件事。</p>
+        </div>
+      </div>
+      <div class="faq-grid">
+        <details class="faq"><summary>投稿需要专业设备吗？</summary><p>不需要。手机拍摄即可，关键是现场收音尽量清晰、画面稳定。通过初审后，平台会提供收音建议与免费后期模板，部分入选者可申请设备借用。</p></details>
+        <details class="faq"><summary>演唱别人的歌会有版权问题吗？</summary><p>会有。翻唱作品需确认原曲授权或属于可翻唱范围，投稿时请如实填写曲目信息。平台复核团队会逐一核对，涉及商业演出的需提供授权证明。</p></details>
+        <details class="faq"><summary>未成年人可以出镜吗？</summary><p>可以，但必须取得监护人书面同意。成片发布前会对未成年人面部做模糊处理，并隐去学校、住址等敏感信息，这是我们的硬性规定。</p></details>
+        <details class="faq"><summary>视频上线后还能修改吗？</summary><p>可以申请一次信息修正，包括作者署名、曲目名称与拍摄地。涉及画面内容的重大修改需重新提交复核，通常 3 个工作日内完成。</p></details>
+        <details class="faq"><summary>企业如何与平台合作？</summary><p>可通过页面底部的联系渠道提交合作意向，说明合作形式与预算区间。我们坚持品牌元素不打断演唱本身，具体方案会与内容团队共同确认。</p></details>
+        <details class="faq"><summary>观看需要付费吗？</summary><p>官网现有现场内容全部免费观看。未来可能推出高清下载与无损音轨等增值服务，届时会提前在公告条与官网公布。</p></details>
+      </div>
+
+      <div style="margin-top:38px">
+        <div class="section-head" style="margin-bottom:18px">
+          <div>
+            <span class="kicker">PARTNERS · 合作品牌</span>
+            <h3 style="font-size:20px;font-weight:800;margin-top:4px">与我们一起记录乡村现场</h3>
+          </div>
+        </div>
+        <div class="partners">
+          <div class="partner">梅溪村文化礼堂</div>
+          <div class="partner">皖南乡音计划</div>
+          <div class="partner">县文化馆影像组</div>
+          <div class="partner">山野录音棚</div>
+          <div class="partner">村级公益放映队</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿/联系 -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">把你的村口现场，交给 农村一丝不拉演唱会</h2>
+          <p>无论是一场完整的村晚，还是灶房里的一小段清唱，都可以投稿。通过初审的创作者将获得官方拍摄手册、收音建议与首页推荐机会，优秀作品进入年度现场档案。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="openSubmit">立即投稿</button>
+          <button class="btn btn-outline-light" id="openShare">分享本站</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">村</span>
+          <span>
+            <span class="brand-name">农村一丝不拉演唱会</span>
+            <span class="brand-sub" style="color:#a9907d">官网 · 乡村舞台现场</span>
+          </span>
+        </div>
+        <p class="footer-desc">农村一丝不拉演唱会官方网站，专注乡村舞台现场与草根歌手原创内容，持续为企业、创作者与观众搭建高品质视频内容生态。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">现场视频</a></li>
+          <li><a href="#analysis">品牌解读</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#comments">观众口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿报名</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与声明</h4>
+        <ul>
+          <li>合作咨询：brand@cunkou-live.cn</li>
+          <li>投稿邮箱：submit@cunkou-live.cn</li>
+          <li>工作日 9:00 - 18:00 在线</li>
+          <li><a href="#faq">版权与授权说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 农村一丝不拉演唱会 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：皖ICP备2026012386号-1 · 广播电视节目制作经营许可（皖）字第 0417 号</span>
+    </div>
+  </div>
+</footer>
+
+<button class="fab-top" id="fabTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 通用弹窗 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var noticeBar = document.getElementById('noticeBar');
+  var noticeClose = document.getElementById('noticeClose');
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var fabTop = document.getElementById('fabTop');
+  var toast = document.getElementById('toast');
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalContent = document.getElementById('modalContent');
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 公告条关闭 */
+  noticeClose.addEventListener('click', function(){
+    noticeBar.classList.add('collapsed');
+    document.documentElement.style.setProperty('--header-h', document.querySelector('.site-header').offsetHeight + 'px');
+  });
+
+  /* 移动端导航折叠 */
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 760){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索反馈 */
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){
+      searchFeedback.textContent = '请输入歌手、村落或专题关键词，例如“寒夜”“唢呐”“村晚”。';
+      searchFeedback.classList.add('show');
+      return;
+    }
+    searchFeedback.textContent = '已按“' + q + '”检索站内现场与专题，当前为演示结果：可在下方现场视频与专题企划中查看相关内容。';
+    searchFeedback.classList.add('show');
+    showToast('已为你筛选：' + q);
+    var target = document.getElementById('videos');
+    if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var raw = numEl ? numEl.textContent : '';
+      var n = parseInt(raw.replace(/[^0-9]/g,''),10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(numEl){
+        n = liked ? n + 1 : Math.max(0, n - 1);
+        numEl.textContent = n.toLocaleString('en-US');
+      }
+      showToast(liked ? '已点赞，感谢支持原创现场' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到我的现场清单' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  function openModal(html){
+    modalContent.innerHTML = html;
+    modalMask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(
+        '<h3 id="modalTitle">分享这个现场</h3>' +
+        '<p>把农村一丝不拉演唱会的现场发给朋友，一起听见村口的声音。</p>' +
+        '<div class="share-row">' +
+        '<button class="share-chip" data-copy>复制链接</button>' +
+        '<button class="share-chip" data-wechat>微信好友</button>' +
+        '<button class="share-chip" data-weibo>分享到微博</button>' +
+        '</div>'
+      );
+      bindShare();
+    });
+  });
+
+  document.getElementById('openShare').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">分享本站</h3>' +
+      '<p>农村一丝不拉演唱会官网持续更新乡村现场，欢迎分享给同样喜欢真实记录的朋友。</p>' +
+      '<div class="share-row">' +
+      '<button class="share-chip" data-copy>复制链接</button>' +
+      '<button class="share-chip" data-wechat>微信好友</button>' +
+      '<button class="share-chip" data-weibo>分享到微博</button>' +
+      '</div>'
+    );
+    bindShare();
+  });
+
+  function bindShare(){
+    modalContent.querySelectorAll('[data-copy]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var link = 'https://cunkou-live.example/site';
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(function(){
+            showToast('链接已复制，去分享吧');
+            closeModal();
+          }).catch(function(){ showToast('复制失败，请手动复制'); });
+        }else{
+          showToast('当前环境不支持自动复制');
+        }
+      });
+    });
+    modalContent.querySelectorAll('[data-wechat]').forEach(function(b){
+      b.addEventListener('click', function(){ showToast('请打开微信，粘贴链接发送给好友'); closeModal(); });
+    });
+    modalContent.querySelectorAll('[data-weibo]').forEach(function(b){
+      b.addEventListener('click', function(){ showToast('已唤起微博分享入口（演示）'); closeModal(); });
+    });
+  }
+
+  /* 投稿弹窗 */
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">投稿你的乡村现场</h3>' +
+      '<p>填写基本信息即可提交初审，通过后我们会联系你补充素材。请确保出镜人员知情同意。</p>' +
+      '<form id="submitForm">' +
+      '<label for="sName">你的昵称</label>' +
+      '<input id="sName" type="text" placeholder="例如：阿禾在麦田" required>' +
+      '<label for="sPlace">拍摄地点（村/镇）</label>' +
+      '<input id="sPlace" type="text" placeholder="例如：皖南梅溪村" required>' +
+      '<label for="sDesc">现场简介</label>' +
+      '<textarea id="sDesc" placeholder="曲目、人数、拍摄设备、大致时长…"></textarea>' +
+      '<div class="modal-actions">' +
+      '<button type="button" class="btn btn-ghost btn-sm" data-cancel>取消</button>' +
+      '<button type="submit" class="btn btn-primary btn-sm">提交初审</button>' +
+      '</div>' +
+      '</form>'
+    );
+    var form = document.getElementById('submitForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('sName').value.trim();
+      var place = document.getElementById('sPlace').value.trim();
+      if(!name || !place){ showToast('请填写昵称与拍摄地点'); return; }
+      closeModal();
+      showToast('投稿已提交，我们将在 3 个工作日内联系你');
+    });
+    modalContent.querySelector('[data-cancel]').addEventListener('click', closeModal);
+  });
+
+  /* 写短评 */
+  document.getElementById('openComment').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">写一条短评</h3>' +
+      '<p>说说你最喜欢的一场现场，或者给创作者一点建议。</p>' +
+      '<form id="commentForm">' +
+      '<label for="cName">你的昵称</label>' +
+      '<input id="cName" type="text" placeholder="例如：林间听风" required>' +
+      '<label for="cText">短评内容</label>' +
+      '<textarea id="cText" placeholder="例如：寒夜那期让我想起小时候的晒谷场…" required></textarea>' +
+      '<div class="modal-actions">' +
+      '<button type="button" class="btn btn-ghost btn-sm" data-cancel>取消</button>' +
+      '<button type="submit" class="btn btn-primary btn-sm">发布短评</button>' +
+      '</div>' +
+      '</form>'
+    );
+    var form = document.getElementById('commentForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('cName').value.trim();
+      var text = document.getElementById('cText').value.trim();
+      if(!name || !text){ showToast('请填写昵称与短评内容'); return; }
+      closeModal();
+      showToast('短评已提交，审核通过后展示');
+    });
+    modalContent.querySelector('[data-cancel]').addEventListener('click', closeModal);
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('openFeedback').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">问题反馈</h3>' +
+      '<p>遇到播放异常、信息有误或版权问题，都可以告诉我们。</p>' +
+      '<form id="feedbackForm">' +
+      '<label for="fType">反馈类型</label>' +
+      '<select id="fType" style="width:100%;border:1px solid #ecd9c2;border-radius:10px;padding:10px 12px;font-size:13.5px;background:#fff;color:#2a1c12">' +
+      '<option>播放异常</option><option>信息有误</option><option>版权问题</option><option>合作咨询</option>' +
+      '</select>' +
+      '<label for="fText">具体情况</label>' +
+      '<textarea id="fText" placeholder="请描述问题出现的位置与现象…" required></textarea>' +
+      '<div class="modal-actions">' +
+      '<button type="button" class="btn btn-ghost btn-sm" data-cancel>取消</button>' +
+      '<button type="submit" class="btn btn-primary btn-sm">提交反馈</button>' +
+      '</div>' +
+      '</form>'
+    );
+    var form = document.getElementById('feedbackForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var text = document.getElementById('fText').value.trim();
+      if(!text){ showToast('请填写具体情况'); return; }
+      closeModal();
+      showToast('反馈已收到，我们会尽快处理');
+    });
+    modalContent.querySelector('[data-cancel]').addEventListener('click', closeModal);
+  });
+
+  /* 作者信息弹窗 */
+  document.querySelectorAll('[data-author]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var author = a.getAttribute('data-author');
+      var bio = a.getAttribute('data-bio');
+      openModal(
+        '<h3 id="modalTitle">' + author + '</h3>' +
+        '<p>' + bio + '</p>' +
+        '<p style="font-size:13px;color:#7a6a58">擅长领域已在其作品页标注，完整作品列表可在现场视频板块查看。如需合作，请通过页脚邮箱联系内容团队。</p>' +
+        '<div class="modal-actions">' +
+        '<button type="button" class="btn btn-primary btn-sm" data-close2>知道了</button>' +
+        '</div>'
+      );
+      modalContent.querySelector('[data-close2]').addEventListener('click', closeModal);
+    });
+  });
+
+  /* 回到顶部 */
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ fabTop.classList.add('show'); }
+    else{ fabTop.classList.remove('show'); }
+  });
+  fabTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 更新吸顶高度，确保锚点偏移正确 */
+  function syncHeaderHeight(){
+    var h = document.querySelector('.site-header').offsetHeight;
+    if(noticeBar && !noticeBar.classList.contains('collapsed')){
+      h += noticeBar.offsetHeight;
+    }
+    document.documentElement.style.setProperty('--header-h', h + 'px');
+  }
+  window.addEventListener('load', syncHeaderHeight);
+  window.addEventListener('resize', syncHeaderHeight);
+  syncHeaderHeight();
+})();
+</script>
+</body>
+          </html>
